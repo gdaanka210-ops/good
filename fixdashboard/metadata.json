@@ -1,0 +1,5 @@
+{
+  "name": "fixDashboard",
+  "description": "A high-fidelity glassmorphic business administration dashboard featuring analytics, user management, financial tracking, and system status.",
+  "requestFramePermissions": []
+}
